@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sign Up | Neon Portal</title>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, #060606 0%, #000 100%);
+    overflow: hidden;
+  }
+
+  .neon-container {
+    position: relative;
+    width: 380px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(10, 10, 10, 0.7);
+    box-shadow: 0 0 30px #00fff2, inset 0 0 20px #008c88;
+    backdrop-filter: blur(15px);
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .neon-container:hover {
+    box-shadow: 0 0 40px #00fff2, inset 0 0 30px #00eaff;
+  }
+
+  h2 {
+    font-size: 1.8em;
+    color: #00fff2;
+    text-shadow: 0 0 20px #00fff2, 0 0 40px #00fff2;
+    margin-bottom: 20px;
+  }
+
+  .input-box {
+    position: relative;
+    margin: 20px 0;
+  }
+
+  .input-box input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1em;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #00fff2;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+  }
+
+  .input-box input:focus {
+    border-color: #ff00ff;
+    box-shadow: 0 0 15px #ff00ff, 0 0 30px #ff00ff;
+  }
+
+  .neon-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    color: #fff;
+    background: linear-gradient(90deg, #00fff2, #ff00ff);
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 0 20px #00fff2, 0 0 40px #ff00ff;
+    transition: 0.4s;
+  }
+
+  .neon-btn:hover {
+    background: linear-gradient(90deg, #ff00ff, #00fff2);
+    transform: scale(1.05);
+    box-shadow: 0 0 40px #ff00ff, 0 0 60px #00fff2;
+  }
+
+  .link-text {
+    margin-top: 15px;
+    font-size: 0.9em;
+    color: #aaa;
+  }
+
+  .link-text a {
+    color: #00fff2;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+
+  .link-text a:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+  }
+
+  /* Animated floating neon orbs for luxury look */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(40px);
+    opacity: 0.6;
+    animation: float 8s infinite ease-in-out;
+  }
+
+  .orb:nth-child(1) {
+    width: 150px; height: 150px;
+    background: #00fff2;
+    top: -40px; left: -40px;
+  }
+
+  .orb:nth-child(2) {
+    width: 100px; height: 100px;
+    background: #ff00ff;
+    bottom: -30px; right: -20px;
+    animation-delay: 4s;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+</style>
+</head>
+
+<body>
+  <div class="neon-container">
+    <div class="orb"></div>
+    <div class="orb"></div>
+    <h2>Create Account</h2>
+    <form>
+      <div class="input-box">
+        <input type="text" placeholder="Full Name" required />
+      </div>
+      <div class="input-box">
+        <input type="email" placeholder="Email Address" required />
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Password" required />
+      </div>
+      <button type="submit" class="neon-btn">Sign Up</button>
+      <div class="link-text">
+        Already have an account? <a href="#">Log in</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
